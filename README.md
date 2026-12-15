@@ -1,0 +1,50 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/aim-lockup-transparent-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/aim-lockup-transparent-light.svg" />
+    <img alt="Aim — Agent Interface Multiplexer" src="assets/aim-lockup-transparent-dark.svg" width="240" />
+  </picture>
+</p>
+
+<h3 align="center">Agent Interface Multiplexer</h3>
+<p align="center">
+  Modal. Recursive. Composable.<br />
+  <a href="https://nd7.dev/aim">nd7.dev/aim</a> · Built by <a href="https://github.com/nd7-dev">nd7</a>
+</p>
+
+---
+
+**Aim** is a native macOS, Metal-accelerated terminal workspace built for orchestrating multiple AI coding agents, shells, and sandboxed execution environments side by side.
+
+## Highlights (Canary)
+
+- **Native Metal terminal renderer** backed by `nd7-render` and `libnd7term` (full Unicode, Arabic/RTL & CJK shaping, Nerd Fonts, frosted-glass translucency, 40+ bundled themes, and `~/.config/aim/config.toml` hot reload).
+- **Persistent sessions & splits (`nd7d`)** — sessions survive app restarts; manage windows, splits, labels, and folding via the sidebar, `⌘K` switcher, `⇧⌘P` quick actions, or the `nd7` CLI.
+- **Live agent awareness** — automatic foreground process badges, 5-state attention rollup (`blocked`, `working`, `done`, `idle`), and native macOS notifications (`OSC 9`/`777` + agent lifecycle hooks).
+- **Kernel sandbox & interactive F6 permission approvals** — sandboxed blocks with Seatbelt floor protection, MCP permission tools (`nd7 mcp`), prompt-injection-resistant inline pane approval banners, and interactive macOS notification actions (**Allow Once** / **Allow Session** / **Deny**).
+- **Multi-agent hook & MCP integration** — one-command `nd7 init` for Claude Code (including `CLAUDE_CONFIG_DIR` profiles), Codex, Antigravity (`agy`), OpenCode, and Gemini CLI.
+
+## Install (macOS Apple Silicon — Canary)
+
+1. Download **`Aim-0.1.0-canary.1-arm64.dmg`** (or `.zip`) from [GitHub Releases](https://github.com/nd7-dev/aim/releases).
+2. Open the DMG and drag **Aim.app** into **Applications**.
+3. **Canary note (ad-hoc signed):** Until Apple Developer ID notarization is enabled, clear the macOS quarantine attribute after copying:
+   ```bash
+   xattr -dr com.apple.quarantine /Applications/Aim.app
+   ```
+4. Launch **Aim** and optionally wire agent hooks + MCP servers:
+   ```bash
+   nd7 init claude codex agy opencode gemini --no-alias
+   ```
+
+## Release Components (`v0.1.0-canary.1`)
+
+| Component | Repository | Tag |
+| :--- | :--- | :--- |
+| App, daemon, CLI & renderer | [`nd7-dev/nd7-core`](https://github.com/nd7-dev/nd7-core/tree/v0.1.0-canary.1) | `v0.1.0-canary.1` |
+| Headless VT core | [`nd7-dev/libnd7term`](https://github.com/nd7-dev/libnd7term/tree/v0.1.0-canary.1) | `v0.1.0-canary.1` |
+| macOS distribution & releases | `nd7-dev/aim` | `v0.1.0-canary.1` |
+
+## Configuration
+
+Aim reads `~/.config/aim/config.toml` and reloads changes live (theme, font, opacity, blur radius, animations, notifications, and keybindings).
