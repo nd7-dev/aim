@@ -18,7 +18,8 @@
 
 ## Highlights (Canary)
 
-- **Native Metal terminal renderer** backed by `nd7-render` and `libnd7term` (full Unicode, Arabic/RTL & CJK shaping, Nerd Fonts, frosted-glass translucency, 40+ bundled themes, and `~/.config/aim/config.toml` hot reload).
+- **Sparkle 2 automatic updates & guided onboarding** — signed in-app updates via `nd7.dev/aim/appcast.xml`, first-run agent auto-detection with 1-click CLI/MCP setup, and `aim doctor` environment diagnostics.
+- **Native Metal terminal renderer** backed by `nd7-render` and `libnd7term` (full Unicode, Arabic/RTL & CJK shaping, OpenType programming ligatures, Nerd Fonts, frosted-glass translucency, 44 bundled themes, and `~/.config/aim/config.toml` hot reload).
 - **Persistent sessions & splits (`aimd`)** — sessions survive app restarts; manage windows, splits, labels, and folding via the sidebar, `⌘P` Unified Command Palette, Activity Inbox (`⌘.`), or the `aim` CLI.
 - **Live agent awareness** — automatic foreground process badges, 5-state attention rollup (`blocked`, `working`, `done`, `idle`), and native macOS notifications (`OSC 9`/`777` + agent lifecycle hooks).
 - **Kernel sandbox & interactive F6 permission approvals** — sandboxed blocks with Seatbelt floor protection, MCP permission tools (`nd7 mcp`), prompt-injection-resistant inline pane approval banners, and interactive macOS notification actions (**Allow Once** / **Allow Session** / **Deny**).
@@ -26,20 +27,20 @@
 
 ## Install (macOS Apple Silicon)
 
-1. Download **`Aim-0.1.0-canary.5-arm64.dmg`** (or `.zip`) from [GitHub Releases](https://github.com/nd7-dev/aim/releases).
-2. Open the DMG and drag **Aim.app** into **Applications** (Apple Developer ID signed & notarized — no quarantine workaround needed).
-3. Launch **Aim** and optionally wire agent hooks + MCP servers:
+1. Download **`Aim-0.1.0-canary.6-arm64.dmg`** (or `.zip`) from [GitHub Releases](https://github.com/nd7-dev/aim/releases).
+2. Open the DMG and drag **Aim.app** into **Applications** (Apple Developer ID signed & notarized — automatic updates enabled via Sparkle).
+3. Launch **Aim** — the guided first-run setup detects your coding agents and wires hooks, `nd7 mcp`, and the `aim`/`nd7` CLIs in one click (or run `aim doctor` anytime):
    ```bash
    nd7 init claude codex agy opencode gemini --no-alias
    ```
 
-## Release Components (`v0.1.0-canary.5`)
+## Release Components (`v0.1.0-canary.6`)
 
 | Component | Repository | Tag |
 | :--- | :--- | :--- |
-| App, daemon, CLI & renderer | [`nd7-dev/nd7-core`](https://github.com/nd7-dev/nd7-core/tree/v0.1.0-canary.5) | `v0.1.0-canary.5` |
+| App, daemon, CLI & renderer | [`nd7-dev/nd7-core`](https://github.com/nd7-dev/nd7-core/tree/v0.1.0-canary.6) | `v0.1.0-canary.6` |
 | Headless VT core | [`nd7-dev/libnd7term`](https://github.com/nd7-dev/libnd7term/tree/v0.1.0-canary.1) | `v0.1.0-canary.1` |
-| macOS distribution & releases | `nd7-dev/aim` | `v0.1.0-canary.5` |
+| macOS distribution & releases | `nd7-dev/aim` | `v0.1.0-canary.6` |
 
 ## Configuration
 
