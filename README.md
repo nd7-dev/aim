@@ -18,12 +18,14 @@
 
 ## Highlights (Canary)
 
-- **Sparkle 2 automatic updates & guided onboarding** — signed in-app updates via `nd7.dev/aim/appcast.xml`, first-run agent auto-detection with 1-click CLI/MCP setup, and `aim doctor` environment diagnostics.
+- **Aim Roam (remote workspaces)** — SSH-bootstrapped QUIC (`aim-roam/1`) with automatic `yamux` SSH-Mux fallback, multi-machine sidebar with RTT/transport chips, Fleet Shadow Cache (`aim @all ls`), and seamless Wi-Fi/5G roaming.
+- **Aim agent skill & layout CLI (`aim skill`, `focus`, `zoom`, `resize`, `swap`)** — `nd7 init` and guided onboarding automatically install the progressive-disclosure Aim skill stub across Claude Code, Codex, Antigravity (`agy`), OpenCode, and Gemini CLI so coding agents can create and modify sessions/panes safely and escalate cross-block access via `nd7 mcp`.
+- **Sparkle 2 automatic updates & guided onboarding** — signed in-app updates via `nd7.dev/aim/appcast.xml`, first-run agent auto-detection with 1-click CLI/MCP/skill setup, and `aim doctor` environment diagnostics.
 - **Native Metal terminal renderer** backed by `nd7-render` and `libnd7term` (full Unicode, Arabic/RTL & CJK shaping, OpenType programming ligatures, Nerd Fonts, frosted-glass translucency, 44 bundled themes, and `~/.config/aim/config.toml` hot reload).
 - **Persistent sessions & splits (`aimd`)** — sessions survive app restarts; manage windows, splits, labels, and folding via the sidebar, `⌘P` Unified Command Palette, Activity Inbox (`⌘.`), or the `aim` CLI.
 - **Live agent awareness** — automatic foreground process badges, 5-state attention rollup (`blocked`, `working`, `done`, `idle`), and native macOS notifications (`OSC 9`/`777` + agent lifecycle hooks).
 - **Kernel sandbox & interactive F6 permission approvals** — sandboxed blocks with Seatbelt floor protection, MCP permission tools (`nd7 mcp`), prompt-injection-resistant inline pane approval banners, and interactive macOS notification actions (**Allow Once** / **Allow Session** / **Deny**).
-- **Multi-agent hook & MCP integration** — one-command `nd7 init` for Claude Code (including `CLAUDE_CONFIG_DIR` profiles), Codex, Antigravity (`agy`), OpenCode, and Gemini CLI.
+- **Multi-agent hook, MCP & skill integration** — one-command `nd7 init` for Claude Code (including `CLAUDE_CONFIG_DIR` profiles), Codex, Antigravity (`agy`), OpenCode, and Gemini CLI.
 
 ## Install (macOS Apple Silicon)
 
@@ -43,20 +45,20 @@ Both install **Aim.app** (Apple Developer ID signed, notarized, with Sparkle 2 a
 
 ### Direct download
 
-1. Download **`Aim-0.1.0-canary.6-arm64.dmg`** (or `.zip`) from [GitHub Releases](https://github.com/nd7-dev/aim/releases).
+1. Download **`Aim-0.1.0-canary.7-arm64.dmg`** (or `.zip`) from [GitHub Releases](https://github.com/nd7-dev/aim/releases).
 2. Open the DMG and drag **Aim.app** into **Applications**.
-3. Launch **Aim** — the guided first-run setup detects your coding agents and wires hooks, `nd7 mcp`, and the `aim`/`nd7` CLIs in one click (or run `aim doctor` anytime):
+3. Launch **Aim** — the guided first-run setup detects your coding agents and wires hooks, `nd7 mcp`, the Aim agent skill, and the `aim`/`nd7` CLIs in one click (or run `aim doctor` anytime):
    ```bash
    nd7 init claude codex agy opencode gemini --no-alias
    ```
 
-## Release Components (`v0.1.0-canary.6`)
+## Release Components (`v0.1.0-canary.7`)
 
 | Component | Repository | Tag |
 | :--- | :--- | :--- |
-| App, daemon, CLI & renderer | [`nd7-dev/nd7-core`](https://github.com/nd7-dev/nd7-core/tree/v0.1.0-canary.6) | `v0.1.0-canary.6` |
+| App, daemon, CLI & renderer | [`nd7-dev/nd7-core`](https://github.com/nd7-dev/nd7-core/tree/v0.1.0-canary.7) | `v0.1.0-canary.7` |
 | Headless VT core | [`nd7-dev/libnd7term`](https://github.com/nd7-dev/libnd7term/tree/v0.1.0-canary.1) | `v0.1.0-canary.1` |
-| macOS distribution & releases | `nd7-dev/aim` | `v0.1.0-canary.6` |
+| macOS distribution & releases | `nd7-dev/aim` | `v0.1.0-canary.7` |
 
 ## Configuration
 
