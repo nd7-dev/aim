@@ -48,20 +48,20 @@ Both install **Aim.app** (Apple Developer ID signed, notarized, with Sparkle 2 a
 
 ### Direct download
 
-1. Download **`Aim-0.1.0-canary.10-arm64.dmg`** (or `.zip`) from [GitHub Releases](https://github.com/nd7-dev/aim/releases).
+1. Download **`Aim-0.1.0-canary.11-arm64.dmg`** (or `.zip`) from [GitHub Releases](https://github.com/nd7-dev/aim/releases).
 2. Open the DMG and drag **Aim.app** into **Applications**.
 3. Launch **Aim** — the guided first-run setup detects your coding agents and wires hooks, `nd7 mcp`, the Aim agent skill, and the `aim`/`nd7` CLIs in one click (or run `aim doctor` anytime):
    ```bash
    nd7 init claude codex agy opencode gemini --no-alias
    ```
 
-## Release Components (`v0.1.0-canary.10`)
+## Release Components (`v0.1.0-canary.11`)
 
 | Component | Repository | Tag |
 | :--- | :--- | :--- |
-| App, daemon, CLI & renderer | [`nd7-dev/nd7-core`](https://github.com/nd7-dev/nd7-core/tree/v0.1.0-canary.10) | `v0.1.0-canary.10` |
+| App, daemon, CLI & renderer | [`nd7-dev/nd7-core`](https://github.com/nd7-dev/nd7-core/tree/v0.1.0-canary.11) | `v0.1.0-canary.11` |
 | Headless VT core | [`nd7-dev/libnd7term`](https://github.com/nd7-dev/libnd7term/tree/v0.1.0-canary.1) | `v0.1.0-canary.1` |
-| macOS distribution & releases | `nd7-dev/aim` | `v0.1.0-canary.10` |
+| macOS distribution & releases | `nd7-dev/aim` | `v0.1.0-canary.11` |
 
 ## Configuration
 
