@@ -27,8 +27,18 @@
 
 ## Install (macOS Apple Silicon)
 
+### Homebrew (recommended)
+
+```bash
+brew install --cask nd7-dev/tap/aim
+```
+
+This installs **Aim.app** (Apple Developer ID signed, notarized, with Sparkle 2 automatic updates) and adds `aim` and `nd7` to your `PATH`.
+
+### Direct download
+
 1. Download **`Aim-0.1.0-canary.6-arm64.dmg`** (or `.zip`) from [GitHub Releases](https://github.com/nd7-dev/aim/releases).
-2. Open the DMG and drag **Aim.app** into **Applications** (Apple Developer ID signed & notarized — automatic updates enabled via Sparkle).
+2. Open the DMG and drag **Aim.app** into **Applications**.
 3. Launch **Aim** — the guided first-run setup detects your coding agents and wires hooks, `nd7 mcp`, and the `aim`/`nd7` CLIs in one click (or run `aim doctor` anytime):
    ```bash
    nd7 init claude codex agy opencode gemini --no-alias
