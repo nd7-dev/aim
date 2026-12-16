@@ -33,7 +33,13 @@
 brew install --cask nd7-dev/tap/aim
 ```
 
-This installs **Aim.app** (Apple Developer ID signed, notarized, with Sparkle 2 automatic updates) and adds `aim` and `nd7` to your `PATH`.
+### Standalone installer
+
+```bash
+curl -fsSL https://nd7.dev/install.sh | sh
+```
+
+Both install **Aim.app** (Apple Developer ID signed, notarized, with Sparkle 2 automatic updates) and add `aim` and `nd7` to your `PATH`.
 
 ### Direct download
 
