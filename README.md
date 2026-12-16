@@ -18,6 +18,9 @@
 
 ## Highlights (Canary)
 
+- **Chrome-style session persistence & automatic restoration** — sessions, windows, split layouts, working directories, Seatbelt sandboxes, terminal scrollback (silently restored), and coding agents (`claude --resume`, `codex resume`, `gemini --resume`, `opencode --session`, `agy --resume`) automatically survive `aimd` restarts, upgrades, crashes, and macOS reboots, with one-click **Restart & Restore** in both the Menu Bar and Aim.app plus `aim server restart` / `aim server snapshot`.
+- **Smooth configurable GPU cursor animations** — 4-corner spring-interpolated Metal cursor rendering (`off` / `glide` / `smear` / `comet`) with `CADisplayLink` pacing, macOS Reduce Motion support, live Settings preview, and `[terminal]` `config.toml` tuning.
+- **Remote file & image attachment uploads (`file.upload`)** — drag-and-drop files or paste screenshots directly into remote Aim Roam panes (or run `aim upload`), streaming chunks securely over QUIC/SSH-Mux into per-block remote staging with automatic path insertion.
 - **Aim Roam (remote workspaces)** — SSH-bootstrapped QUIC (`aim-roam/1`) with automatic `yamux` SSH-Mux fallback, multi-machine sidebar with RTT/transport chips, Fleet Shadow Cache (`aim @all ls`), and seamless Wi-Fi/5G roaming.
 - **Aim agent skill & layout CLI (`aim skill`, `focus`, `zoom`, `resize`, `swap`)** — `nd7 init` and guided onboarding automatically install the progressive-disclosure Aim skill stub across Claude Code, Codex, Antigravity (`agy`), OpenCode, and Gemini CLI so coding agents can create and modify sessions/panes safely and escalate cross-block access via `nd7 mcp`.
 - **Sparkle 2 automatic updates & guided onboarding** — signed in-app updates via `nd7.dev/aim/appcast.xml`, first-run agent auto-detection with 1-click CLI/MCP/skill setup, and `aim doctor` environment diagnostics.
@@ -45,20 +48,20 @@ Both install **Aim.app** (Apple Developer ID signed, notarized, with Sparkle 2 a
 
 ### Direct download
 
-1. Download **`Aim-0.1.0-canary.7-arm64.dmg`** (or `.zip`) from [GitHub Releases](https://github.com/nd7-dev/aim/releases).
+1. Download **`Aim-0.1.0-canary.8-arm64.dmg`** (or `.zip`) from [GitHub Releases](https://github.com/nd7-dev/aim/releases).
 2. Open the DMG and drag **Aim.app** into **Applications**.
 3. Launch **Aim** — the guided first-run setup detects your coding agents and wires hooks, `nd7 mcp`, the Aim agent skill, and the `aim`/`nd7` CLIs in one click (or run `aim doctor` anytime):
    ```bash
    nd7 init claude codex agy opencode gemini --no-alias
    ```
 
-## Release Components (`v0.1.0-canary.7`)
+## Release Components (`v0.1.0-canary.8`)
 
 | Component | Repository | Tag |
 | :--- | :--- | :--- |
-| App, daemon, CLI & renderer | [`nd7-dev/nd7-core`](https://github.com/nd7-dev/nd7-core/tree/v0.1.0-canary.7) | `v0.1.0-canary.7` |
+| App, daemon, CLI & renderer | [`nd7-dev/nd7-core`](https://github.com/nd7-dev/nd7-core/tree/v0.1.0-canary.8) | `v0.1.0-canary.8` |
 | Headless VT core | [`nd7-dev/libnd7term`](https://github.com/nd7-dev/libnd7term/tree/v0.1.0-canary.1) | `v0.1.0-canary.1` |
-| macOS distribution & releases | `nd7-dev/aim` | `v0.1.0-canary.7` |
+| macOS distribution & releases | `nd7-dev/aim` | `v0.1.0-canary.8` |
 
 ## Configuration
 
