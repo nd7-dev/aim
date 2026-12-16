@@ -61,3 +61,7 @@ Both install **Aim.app** (Apple Developer ID signed, notarized, with Sparkle 2 a
 ## Configuration
 
 Aim reads `~/.config/aim/config.toml` and reloads changes live (theme, font, opacity, blur radius, animations, notifications, and keybindings).
+
+## License
+
+Aim and its underlying Rust libraries (`nd7-core`, `aimd`, `nd7-render`, `nd7-proto`, `nd7term`, and `nd7term-vt-abi`) are open source under the [MIT License](LICENSE).
